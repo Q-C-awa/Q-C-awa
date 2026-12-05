@@ -7,7 +7,7 @@
 
 <!-- Animated welcome message -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Pacifico&size=40&pause=1000&color=F7D665&center=true&vCenter=true&width=800&height=100&lines=Welcome+to+my+Ocean+of+Code;Where+Creativity+Flows+Like+Waves;Let's+Dive+into+Something+Amazing!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Pacifico&size=40&pause=1000&color=F7D665&center=true&vCenter=true&width=800&height=100&lines=Welcome+to+my+Ocean+of+Cute;Where+Creativity+Flows+Like+Waves;Let's+Dive+into+Something+Amazing!" alt="Typing SVG" />
 </div>
 
 <!-- Fancy Social Links -->
@@ -50,7 +50,7 @@
 <!-- Tech Stack with Wave Animation -->
 <h3 align="center">
   <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30px">
-  技术之浪 | Tech Waves
+  技术之旅 | Tech Waves
 </h3>
 
 <div align="center">
@@ -62,7 +62,7 @@
 <!-- Interests with Wave Theme -->
 <h3 align="center">
   <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="30">
-  浪花兴趣 | Wave Interests
+  闲适杂趣 | Wave Interests
 </h3>
 
 <div align="center">
